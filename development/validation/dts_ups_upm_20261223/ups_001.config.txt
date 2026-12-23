@@ -1,0 +1,89 @@
+@ Report : DTS_UPS_20261223
+
+####################
+@ FilterSet : DTS_UPS_20261223
+####################
+
+@ Domain : PostAssembly
+@ Apply all to Parameter : NO
+@ Attributes :
+    @@ Operation :
+        = 6248, = CLASSHOT
+    ;
+    @@ VisualId :
+        = D6050G1U00103,
+        = D6050G1U00104,
+        = D6050G1U00121,
+        = D6050G1U00136,
+        = D6050G1U00188,
+        = D6050G1U00221,
+        = D6050G1U00474,
+        = D60U2C3900099,
+        = D60U2C3900123,
+        = D60U2C3900131,
+        = D60U2C3900132,
+        = D60U2C3900137,
+        = D60U2C3900146,
+        = D60U2C3900159,
+        = D60U2C3900187,
+        = D60U2C3900188,
+        = D60U2C3900191,
+        = D60U2C3900205,
+        = D60U2C3900210,
+        = D60U2C3900216,
+        = D60U2C3900222,
+        = D60U2C3900225,
+        = D60U2C3900244,
+        = D60U2C3900266,
+        = D60U2C3900311,
+        = D60U2C3900316,
+        = D60U2C3900341,
+        = D60U2C3900344,
+        = D60U2C3900353,
+        = D60U2C3900365,
+        = D60U2C3900379,
+        = D60U2C3900380,
+        = D60U2C3900407,
+        = D60U2C3900464,
+        = D616M8J200171,
+        = D616M8J200224,
+        = D616M8J200225,
+        = D616M8J200226,
+        = D616M8J200505,
+        = D616M8J200507
+    ;
+
+####################
+@ Parameters : DTS_UPS_20261223
+
+@ Operations :
+    @@ 6248|CLASSHOT : Alias = CLASSHOT; Data Domain = CLASS; SubFlow Step = CLASSHOT; Show Latest = No; Lots From Filterset = No; Display Index = 1;
+
+@ Sorting Direction : NONE
+
+@ Parameters Group : Session Data
+    @@ "0|Lot" : Operations = 6248|CLASSHOT;
+    @@ "1|Program Name" : Operations = 6248|CLASSHOT;
+    @@ "2|Operation" : Operations = 6248|CLASSHOT;
+    @@ "3|Testing Entity" : Operations = 6248|CLASSHOT;
+    @@ "4|LOTS Seq Key" : Operations = 6248|CLASSHOT;
+    @@ "5|LOTS Unit Id" : Operations = 6248|CLASSHOT;
+    @@ "6|LOTS Start Date Time" : Operations = 6248|CLASSHOT;
+    @@ "7|LOTS End Date Time" : Operations = 6248|CLASSHOT;
+    @@ "8|Module Level Unit Id" : Operations = 6248|CLASSHOT;
+
+@ Parameters Group : String
+# Group Settings :  [ Data Type Position = None; Spm Option = False;  ]
+    @@ "0|VA-IN*UPSVFPASSFLOW*" : Operations = 6248|CLASSHOT;
+
+####################
+@ Report Format
+####################
+
+@ Data Tracking Level : Units
+@ Format : Raw Data
+@ Report Output Format : Csv
+@ Naming Convention : Test Name, Operation
+@ Pivot SSID : NO
+@ Stack Session Data : NO
+@ Chunk Files : NO

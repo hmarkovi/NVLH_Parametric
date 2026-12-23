@@ -1,0 +1,50 @@
+@ Report : DTS_UPM_SESSION_PILOT
+
+####################
+@ FilterSet : DTS_UPM_SESSION_PILOT
+####################
+
+@ Domain : PostAssembly
+@ Apply all to Parameter : NO
+@ Attributes :
+    @@ VisualId :
+        = D6050G1U00103
+    ;
+
+####################
+@ Parameters : DTS_UPM_SESSION_PILOT
+####################
+
+@ Operations :
+    @@ 6248| : Data Domain = CLASS; Show Latest = No; Lots From Filterset = No; Display Index = 1;
+    @@ 119325| : Alias = SORT; Data Domain = SORT; Show Latest = No; Display Index = 2;
+    @@ 6248|CLASSHOT : Alias = CLASSHOT; Data Domain = CLASS; SubFlow Step = CLASSHOT; Show Latest = No; Lots From Filterset = No; Display Index = 3;
+
+@ Sorting Direction : NONE
+
+@ Parameters Group : Session Data
+    @@ "0|Lot" : Operations = 6248, 119325, 6248|CLASSHOT;
+    @@ "1|Program Name" : Operations = 6248, 119325, 6248|CLASSHOT;
+    @@ "2|Operation" : Operations = 6248, 119325, 6248|CLASSHOT;
+    @@ "3|Testing Entity" : Operations = 6248, 119325, 6248|CLASSHOT;
+    @@ "4|LOTS Seq Key" : Operations = 6248, 119325, 6248|CLASSHOT;
+    @@ "5|LOTS Start Date Time" : Operations = 6248, 119325, 6248|CLASSHOT;
+    @@ "6|LOTS End Date Time" : Operations = 6248, 119325, 6248|CLASSHOT;
+    @@ "7|LOTS Unit Id" : Operations = 6248, 119325, 6248|CLASSHOT;
+    @@ "8|Module Level Unit Id" : Operations = 6248, 119325, 6248|CLASSHOT;
+
+@ Parameters Group : Parametric
+# Group Settings :  [ Data Type Position = None;  ]
+    @@ "0|*UPM*" : Operations = 6248, 119325, 6248|CLASSHOT;
+
+####################
+@ Report Format
+####################
+
+@ Data Tracking Level : Units
+@ Format : Raw Data
+@ Report Output Format : Csv
+@ Naming Convention : Test Name, Operation
+@ Pivot SSID : NO
+@ Stack Session Data : NO
+@ Chunk Files : NO

@@ -1,0 +1,46 @@
+@ Report : PILOT_UPM_MINIMAL
+
+####################
+@ FilterSet : PILOT_UPM_MINIMAL
+####################
+
+@ Domain : PostAssembly
+@ Apply all to Parameter : NO
+@ Attributes :
+    @@ Operation :
+        = 6248, = CLASSHOT
+    ;
+    @@ VisualId :
+        = D6050G1U00103
+    ;
+
+####################
+@ Parameters : PILOT_UPM_MINIMAL
+####################
+
+@ Operations :
+    @@ 6248|CLASSHOT : Alias = CLASSHOT; Data Domain = CLASS; SubFlow Step = CLASSHOT; Show Latest = No; Lots From Filterset = No; Display Index = 1;
+
+@ Sorting Direction : NONE
+
+@ Parameters Group : Session Data
+    @@ "0|Lot" : Operations = 6248|CLASSHOT;
+    @@ "1|Program Name" : Operations = 6248|CLASSHOT;
+    @@ "2|LOTS Seq Key" : Operations = 6248|CLASSHOT;
+    @@ "3|LOTS End Date Time" : Operations = 6248|CLASSHOT;
+
+@ Parameters Group : Parametric
+# Group Settings :  [ Data Type Position = None;  ]
+    @@ "0|*UPM_0107_DPMH156P48ULVTINVD4_ATOM0ASL_*950_MED" : Operations = 6248|CLASSHOT;
+
+####################
+@ Report Format
+####################
+
+@ Data Tracking Level : Units
+@ Format : Raw Data
+@ Report Output Format : Csv
+@ Naming Convention : Test Name, Operation
+@ Pivot SSID : NO
+@ Stack Session Data : NO
+@ Chunk Files : NO

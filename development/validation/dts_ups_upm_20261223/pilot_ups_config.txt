@@ -1,0 +1,52 @@
+@ Report : DTS_UPS_SESSION_PILOT
+
+####################
+@ FilterSet : DTS_UPS_SESSION_PILOT
+####################
+
+@ Domain : PostAssembly
+@ Apply all to Parameter : NO
+@ Attributes :
+    @@ Operation :
+        = 6248, = CLASSHOT
+    ;
+    @@ VisualId :
+        = D6050G1U00103
+    ;
+
+####################
+@ Parameters : DTS_UPS_SESSION_PILOT
+####################
+
+@ Operations :
+    @@ 6248|CLASSHOT : Alias = CLASSHOT; Data Domain = CLASS; SubFlow Step = CLASSHOT; Show Latest = No; Lots From Filterset = No; Display Index = 1;
+
+@ Sorting Direction : NONE
+
+@ Parameters Group : Session Data
+    @@ "0|Lot" : Operations = 6248|CLASSHOT;
+    @@ "1|Program Name" : Operations = 6248|CLASSHOT;
+    @@ "2|Operation" : Operations = 6248|CLASSHOT;
+    @@ "3|Testing Entity" : Operations = 6248|CLASSHOT;
+    @@ "4|LOTS Seq Key" : Operations = 6248|CLASSHOT;
+    @@ "5|LOTS Unit Id" : Operations = 6248|CLASSHOT;
+    @@ "6|LOTS Start Date Time" : Operations = 6248|CLASSHOT;
+    @@ "7|LOTS End Date Time" : Operations = 6248|CLASSHOT;
+    @@ "8|Module Level Unit Id" : Operations = 6248|CLASSHOT;
+
+@ Parameters Group : String
+# Group Settings :  [ Data Type Position = None; Spm Option = False;  ]
+    @@ "0|VA-IN*UPSVFPASSFLOW*" : Operations = 6248|CLASSHOT;
+    @@ "1|DS-IN-NA-GSDS_D_S::UPSVFPASSFLOW*" : Operations = 6248|CLASSHOT;
+
+####################
+@ Report Format
+####################
+
+@ Data Tracking Level : Units
+@ Format : Raw Data
+@ Report Output Format : Csv
+@ Naming Convention : Test Name, Operation
+@ Pivot SSID : NO
+@ Stack Session Data : NO
+@ Chunk Files : NO

@@ -1,0 +1,60 @@
+@ Report : DTS_UPM_CLASS_20261223
+
+####################
+@ FilterSet : DTS_UPM_CLASS_20261223
+####################
+
+@ Domain : PostAssembly
+@ Apply all to Parameter : NO
+@ Attributes :
+    @@ Operation :
+        = 6248, = CLASSHOT
+    ;
+    @@ VisualId :
+        = D6050G1U00103
+    ;
+
+####################
+@ Parameters : DTS_UPM_CLASS_20261223
+
+@ Operations :
+    @@ 6248|CLASSHOT : Alias = CLASSHOT; Data Domain = CLASS; SubFlow Step = CLASSHOT; Show Latest = No; Lots From Filterset = No; Display Index = 1;
+
+@ Sorting Direction : NONE
+
+@ Parameters Group : Session Data
+    @@ "0|Lot" : Operations = 6248|CLASSHOT;
+    @@ "1|Program Name" : Operations = 6248|CLASSHOT;
+    @@ "2|Operation" : Operations = 6248|CLASSHOT;
+    @@ "3|Testing Entity" : Operations = 6248|CLASSHOT;
+    @@ "4|LOTS Seq Key" : Operations = 6248|CLASSHOT;
+    @@ "5|LOTS Start Date Time" : Operations = 6248|CLASSHOT;
+    @@ "6|LOTS End Date Time" : Operations = 6248|CLASSHOT;
+    @@ "7|LOTS Unit Id" : Operations = 6248|CLASSHOT;
+    @@ "8|Module Level Unit Id" : Operations = 6248|CLASSHOT;
+@ Parameters Group : Parametric
+# Group Settings :  [ Data Type Position = None;  ]
+    @@ "0|UPM_*_CORE*_MED" : Operations = 6248|CLASSHOT;
+    @@ "1|*UPM_0107_DPMH156P48ULVTINVD4_ATOM1ASR_*950_MED" : Operations = 6248|CLASSHOT;
+    @@ "2|*UPM_0107_DPMH156P48ULVTINVD4_ATOM1ASL_*950_MED" : Operations = 6248|CLASSHOT;
+    @@ "3|*UPM_0107_DPMH156P48ULVTINVD4_ATOM0ASR_*950_MED" : Operations = 6248|CLASSHOT;
+    @@ "4|*UPM_0107_DPMH156P48ULVTINVD4_ATOM0ASL_*950_MED" : Operations = 6248|CLASSHOT;
+    @@ "5|*UPM_0107_DPMH156P48ULVTINVD4_COREBCSLICE1BSR_*950_MED" : Operations = 6248|CLASSHOT;
+    @@ "6|*UPM_0107_DPMH156P48ULVTINVD4_COREBCSLICE1BSL_*950_MED" : Operations = 6248|CLASSHOT;
+    @@ "7|*UPM_0107_DPMH156P48ULVTINVD4_COREBCSLICE0BSR_*950_MED" : Operations = 6248|CLASSHOT;
+    @@ "8|*UPM_0107_DPMH156P48ULVTINVD4_COREBCSLICE0BSL_*950_MED" : Operations = 6248|CLASSHOT;
+    @@ "9|*UPM_0107_DPMH156P48ULVTINVD4_UNCOREBCSLICE0BSL_*950_MED" : Operations = 6248|CLASSHOT;
+    @@ "10|*UPM_0107_DPMH156P48ULVTINVD4_FULLDIE_*950_MED" : Operations = 6248|CLASSHOT;
+    @@ "11|TPI_UPM::UPM_X_SCREEN_K_START_X_X_X_X_FEM_CALC_UPM_FEM_LVT_ATOMALL_PDK0P9GA_0950MV" : Operations = 6248|CLASSHOT;
+
+####################
+@ Report Format
+####################
+
+@ Data Tracking Level : Units
+@ Format : Raw Data
+@ Report Output Format : Csv
+@ Naming Convention : Test Name, Operation
+@ Pivot SSID : NO
+@ Stack Session Data : NO
+@ Chunk Files : NO
